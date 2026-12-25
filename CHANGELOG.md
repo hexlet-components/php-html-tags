@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.0.2](https://github.com/hexlet-components/php-html-tags/compare/v2.0.1...v2.0.2) (2026-12-25)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump the github-actions-minor-patch group with 2 updates ([#10](https://github.com/hexlet-components/php-html-tags/issues/10)) ([416f8aa](https://github.com/hexlet-components/php-html-tags/commit/416f8aaf604327f316f8319d380758228729a9bc))
+* **deps:** bump the github-actions-minor-patch group with 2 updates ([#11](https://github.com/hexlet-components/php-html-tags/issues/11)) ([257bd25](https://github.com/hexlet-components/php-html-tags/commit/257bd25a263846eca0c35fcc268807e1d1e37903))
+* **guardrails:** hk, commitlint, typos, rumdl, lychee, betterleaks, osv-scanner ([80ae427](https://github.com/hexlet-components/php-html-tags/commit/80ae4272fb718639bfe50659ab4f11d79f2b64bc))
+
 ## [2.0.1](https://github.com/hexlet-components/php-html-tags/compare/v2.0.0...v2.0.1) (2026-08-18)
 
 
